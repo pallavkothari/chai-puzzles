@@ -6,7 +6,7 @@ A minimalist, warm newsprint-styled Android puzzle suite built for Google Pixel 
 
 Download the signed release APK directly on your Pixel phone:
 
-**[Download ChaiPuzzles-v1.0.apk](https://github.com/pallavkothari/chai-puzzles/releases/download/v1.0.0/ChaiPuzzles-v1.0.apk)**
+**[Download ChaiPuzzles-v1.0.apk](https://github.com/pallavkothari/chai-puzzles/raw/main/releases/ChaiPuzzles-v1.0.apk)**
 
 ### Sideload on a Google Pixel
 1. Tap the download link above on your Pixel phone.

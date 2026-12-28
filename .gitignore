@@ -5,5 +5,6 @@ app/build/
 app/keystore/
 *.jks
 *.apk
+!releases/*.apk
 .idea/
 *.iml
